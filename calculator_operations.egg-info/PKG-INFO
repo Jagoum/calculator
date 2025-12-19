@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: calculator_operations
+Version: 0.1
+Summary: A simple calculator libary in python
+Home-page: 
+Author: Richemond Jagoum Tchioho
+Author-email: jagoum24@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: summary
